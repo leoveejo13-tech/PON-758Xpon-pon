@@ -58,9 +58,9 @@
 
 ### 🏷️ 固件命名规则
 ```
-zk-daepon-<平台设备>-squashfs-sysupgrade-<源码>-<分支>-<日期>.itb
+758x-<平台设备>-squashfs-sysupgrade-<源码>-<分支>-<日期>.itb
 ```
-例：`zk-daepon-airoha-an7581-nokia_xg-040g-md-ubi-squashfs-sysupgrade-pbs05-master-26.10.22-XX.XX.XX.itb`
+例：`758x-airoha-an7581-nokia_xg-040g-md-ubi-squashfs-sysupgrade-pbs05-master-26.10.22-XX.XX.XX.itb`
 
 > ⚠️ 各机型固件虽共用同一内核 / 插件 / PON 配置，但**内存颗粒、分区布局、外设可能不同，切勿混刷**，请按设备名选择对应 `.itb`。
 
