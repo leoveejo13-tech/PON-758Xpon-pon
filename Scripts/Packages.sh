@@ -100,6 +100,14 @@ UPDATE_PACKAGE "luci-lib-taskd" "kenzok8/small-package" "main" "pkg"
 UPDATE_PACKAGE "luci-lib-xterm" "kenzok8/small-package" "main" "pkg"
 UPDATE_PACKAGE "taskd" "kenzok8/small-package" "main" "pkg"
 
+# iStore 商店(iStoreX 首页+应用商店)及依赖 —— 统一从 kenzok8/small-package 拉取
+UPDATE_PACKAGE "quickstart" "kenzok8/small-package" "main" "pkg"
+UPDATE_PACKAGE "luci-app-istorex" "kenzok8/small-package" "main" "pkg"
+UPDATE_PACKAGE "luci-app-store" "kenzok8/small-package" "main" "pkg"
+UPDATE_PACKAGE "luci-lib-taskd" "kenzok8/small-package" "main" "pkg"
+UPDATE_PACKAGE "luci-lib-xterm" "kenzok8/small-package" "main" "pkg"
+UPDATE_PACKAGE "taskd" "kenzok8/small-package" "main" "pkg"
+
 # 编译固件
 UPDATE_PACKAGE "taskd" "luci-app-timecontrol" "main" "pkg"
 UPDATE_PACKAGE "taskd" "luci-app-accesscontrol" "main" "pkg"
